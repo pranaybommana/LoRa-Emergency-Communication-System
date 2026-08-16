@@ -1,0 +1,1349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>LoRa Emergency Communication System</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  >
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- =========================
+     BACKGROUND
+========================= -->
+
+<div class="background-grid"></div>
+
+<div class="background-glow glow-1"></div>
+<div class="background-glow glow-2"></div>
+
+
+<!-- =========================
+     NAVBAR
+========================= -->
+
+<header class="navbar">
+
+  <a href="#home" class="brand">
+
+    <div class="brand-icon">
+      <i class="fa-solid fa-tower-broadcast"></i>
+    </div>
+
+    <div>
+      <strong>LoRa Emergency</strong>
+      <span>Communication System</span>
+    </div>
+
+  </a>
+
+
+  <nav class="nav-links" id="navLinks">
+
+    <a href="#overview" class="active">Overview</a>
+    <a href="#features">Features</a>
+    <a href="#architecture">Architecture</a>
+    <a href="#demo">Demo</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+
+  </nav>
+
+
+  <button class="nav-button" onclick="scrollToSection('architecture')">
+    Explore System
+  </button>
+
+
+  <button class="menu-button" id="menuButton">
+    <i class="fa-solid fa-bars"></i>
+  </button>
+
+</header>
+
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<main id="home">
+
+<section class="hero">
+
+  <div class="hero-left">
+
+    <div class="hero-badge">
+      <i class="fa-solid fa-microchip"></i>
+      IoT • LoRa • ESP32
+    </div>
+
+
+    <h1>
+      LoRa Based
+      <span>Emergency</span>
+      Communication System
+    </h1>
+
+
+    <div class="hero-line"></div>
+
+
+    <p>
+      A reliable long-range emergency communication system
+      built using ESP32 and LoRa SX1278, designed to provide
+      communication when conventional networks are unavailable.
+    </p>
+
+
+    <div class="hero-buttons">
+
+      <button
+        class="primary-button"
+        onclick="scrollToSection('architecture')"
+      >
+        <i class="fa-solid fa-diagram-project"></i>
+        Explore Architecture
+      </button>
+
+
+      <button
+        class="outline-button"
+        onclick="scrollToSection('demo')"
+      >
+        <i class="fa-solid fa-play"></i>
+        View Demo
+      </button>
+
+    </div>
+
+
+    <div class="hero-mini-stats">
+
+      <div>
+        <strong>ESP32</strong>
+        <span>Controller</span>
+      </div>
+
+      <div>
+        <strong>SX1278</strong>
+        <span>LoRa Module</span>
+      </div>
+
+      <div>
+        <strong>5–15 KM</strong>
+        <span>Open Range*</span>
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- HERO VISUAL -->
+
+  <div class="hero-right">
+
+    <div class="signal-ring ring-1"></div>
+    <div class="signal-ring ring-2"></div>
+    <div class="signal-ring ring-3"></div>
+
+    <div class="signal-dot dot-1"></div>
+    <div class="signal-dot dot-2"></div>
+    <div class="signal-dot dot-3"></div>
+
+
+    <div class="hardware-card">
+
+      <div class="hardware-top">
+
+        <span>
+          <i class="fa-solid fa-circle"></i>
+          SYSTEM ONLINE
+        </span>
+
+        <span>433 MHz</span>
+
+      </div>
+
+
+      <div class="hardware-board">
+
+        <div class="esp-chip">
+          ESP32
+          <small>WiFi + MCU</small>
+        </div>
+
+        <div class="lora-chip-visual">
+          LoRa
+          <small>SX1278</small>
+        </div>
+
+        <div class="antenna-visual"></div>
+
+        <div class="red-led"></div>
+
+        <div class="board-lines"></div>
+
+      </div>
+
+
+      <div class="hardware-bottom">
+
+        <div>
+          <i class="fa-solid fa-signal"></i>
+          Long Range
+        </div>
+
+        <div>
+          <i class="fa-solid fa-bolt"></i>
+          Low Power
+        </div>
+
+        <div>
+          <i class="fa-solid fa-bell"></i>
+          Alerts
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<!-- =========================
+     OVERVIEW
+========================= -->
+
+<section class="section overview" id="overview">
+
+  <div class="section-heading">
+
+    <span>01 • OVERVIEW</span>
+
+    <h2>
+      Communication when
+      <strong>networks fail.</strong>
+    </h2>
+
+    <p>
+      The system enables direct wireless communication between
+      emergency nodes using LoRa technology without depending
+      on cellular networks or internet connectivity.
+    </p>
+
+  </div>
+
+
+  <div class="overview-grid">
+
+    <div class="overview-content">
+
+      <div class="info-card">
+
+        <div class="info-icon">
+          <i class="fa-solid fa-tower-broadcast"></i>
+        </div>
+
+        <div>
+          <h3>Long-Range Communication</h3>
+
+          <p>
+            LoRa provides long-range, low-power wireless
+            communication suitable for emergency situations
+            and remote areas.
+          </p>
+        </div>
+
+      </div>
+
+
+      <div class="info-card">
+
+        <div class="info-icon">
+          <i class="fa-solid fa-wifi"></i>
+        </div>
+
+        <div>
+          <h3>Internet Independent</h3>
+
+          <p>
+            Messages can be exchanged directly between
+            LoRa nodes without requiring internet access.
+          </p>
+        </div>
+
+      </div>
+
+
+      <div class="info-card">
+
+        <div class="info-icon">
+          <i class="fa-solid fa-triangle-exclamation"></i>
+        </div>
+
+        <div>
+          <h3>Emergency Alert</h3>
+
+          <p>
+            An emergency switch can trigger a remote alert
+            using LED and buzzer notification mechanisms.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <div class="overview-visual">
+
+      <div class="connection-orbit">
+
+        <div class="node node-a">
+          <i class="fa-solid fa-microchip"></i>
+          <span>NODE A</span>
+        </div>
+
+        <div class="node node-b">
+          <i class="fa-solid fa-microchip"></i>
+          <span>NODE B</span>
+        </div>
+
+        <div class="connection-wave"></div>
+
+      </div>
+
+      <div class="orbit-label">
+        LoRa Wireless Link
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<!-- =========================
+     FEATURES
+========================= -->
+
+<section class="section" id="features">
+
+  <div class="section-heading center">
+
+    <span>02 • FEATURES</span>
+
+    <h2>
+      Built for
+      <strong>critical communication.</strong>
+    </h2>
+
+    <p>
+      The system combines long-range wireless communication,
+      emergency alerts and low-power embedded hardware.
+    </p>
+
+  </div>
+
+
+  <div class="feature-grid">
+
+    <article class="large-feature">
+
+      <div class="feature-number">01</div>
+
+      <div class="feature-icon-large blue">
+        <i class="fa-solid fa-tower-broadcast"></i>
+      </div>
+
+      <h3>Long Range</h3>
+
+      <p>
+        LoRa technology enables communication across
+        long distances while maintaining low power consumption.
+      </p>
+
+      <div class="feature-tag">
+        <i class="fa-solid fa-location-arrow"></i>
+        5–15 KM Open Range*
+      </div>
+
+    </article>
+
+
+    <article class="large-feature">
+
+      <div class="feature-number">02</div>
+
+      <div class="feature-icon-large green">
+        <i class="fa-solid fa-shield-halved"></i>
+      </div>
+
+      <h3>Reliable Communication</h3>
+
+      <p>
+        Direct node-to-node communication helps maintain
+        connectivity when conventional networks are unavailable.
+      </p>
+
+      <div class="feature-tag">
+        <i class="fa-solid fa-link"></i>
+        Network Independent
+      </div>
+
+    </article>
+
+
+    <article class="large-feature">
+
+      <div class="feature-number">03</div>
+
+      <div class="feature-icon-large yellow">
+        <i class="fa-solid fa-battery-three-quarters"></i>
+      </div>
+
+      <h3>Low Power</h3>
+
+      <p>
+        LoRa's low-power characteristics make the system
+        suitable for portable and battery-powered nodes.
+      </p>
+
+      <div class="feature-tag">
+        <i class="fa-solid fa-bolt"></i>
+        Efficient Hardware
+      </div>
+
+    </article>
+
+
+    <article class="large-feature">
+
+      <div class="feature-number">04</div>
+
+      <div class="feature-icon-large purple">
+        <i class="fa-solid fa-bell"></i>
+      </div>
+
+      <h3>Emergency Alerts</h3>
+
+      <p>
+        Emergency events can be transmitted to another node
+        and represented through buzzer and LED alerts.
+      </p>
+
+      <div class="feature-tag">
+        <i class="fa-solid fa-triangle-exclamation"></i>
+        Instant Notification
+      </div>
+
+    </article>
+
+  </div>
+
+</section>
+
+
+
+<!-- =========================
+     ARCHITECTURE
+========================= -->
+
+<section class="section architecture-section" id="architecture">
+
+  <div class="section-heading center">
+
+    <span>03 • SYSTEM ARCHITECTURE</span>
+
+    <h2>
+      Inside the
+      <strong>communication nodes.</strong>
+    </h2>
+
+    <p>
+      Each node is built around an ESP32 microcontroller
+      connected to an SX1278 LoRa transceiver.
+    </p>
+
+  </div>
+
+
+  <!-- NODE DIAGRAM -->
+
+  <div class="architecture-diagram">
+
+
+    <!-- NODE A -->
+
+    <div class="architecture-node">
+
+      <div class="node-header">
+
+        <div class="node-circle">
+          A
+        </div>
+
+        <div>
+          <span>TRANSMITTER</span>
+          <h3>Emergency Node A</h3>
+        </div>
+
+      </div>
+
+
+      <div class="component-box">
+
+        <div class="component-icon">
+          <i class="fa-solid fa-microchip"></i>
+        </div>
+
+        <div>
+          <strong>ESP32</strong>
+          <small>Microcontroller</small>
+        </div>
+
+      </div>
+
+
+      <div class="connector-line"></div>
+
+
+      <div class="component-box lora-component">
+
+        <div class="component-icon">
+          <i class="fa-solid fa-tower-broadcast"></i>
+        </div>
+
+        <div>
+          <strong>SX1278 LoRa</strong>
+          <small>433 MHz Transceiver</small>
+        </div>
+
+      </div>
+
+
+      <div class="pin-list">
+
+        <div class="pin-title">
+          ESP32 → SX1278 CONNECTIONS
+        </div>
+
+        <div class="pin-row">
+          <span>SS / NSS</span>
+          <strong>GPIO 5</strong>
+        </div>
+
+        <div class="pin-row">
+          <span>RST</span>
+          <strong>GPIO 14</strong>
+        </div>
+
+        <div class="pin-row">
+          <span>DIO0</span>
+          <strong>GPIO 26</strong>
+        </div>
+
+        <div class="pin-row">
+          <span>SPI</span>
+          <strong>VSPI</strong>
+        </div>
+
+      </div>
+
+
+      <div class="node-extra">
+
+        <span>
+          <i class="fa-solid fa-toggle-on"></i>
+          Emergency Switch
+          <b>GPIO 4</b>
+        </span>
+
+      </div>
+
+    </div>
+
+
+
+    <!-- CONNECTION -->
+
+    <div class="architecture-link">
+
+      <div class="link-signal">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <i class="fa-solid fa-tower-broadcast"></i>
+
+      <strong>LoRa RF Link</strong>
+
+      <small>Wireless Communication</small>
+
+    </div>
+
+
+
+    <!-- NODE B -->
+
+    <div class="architecture-node">
+
+      <div class="node-header">
+
+        <div class="node-circle receiver">
+          B
+        </div>
+
+        <div>
+          <span>RECEIVER</span>
+          <h3>Emergency Node B</h3>
+        </div>
+
+      </div>
+
+
+      <div class="component-box">
+
+        <div class="component-icon">
+          <i class="fa-solid fa-microchip"></i>
+        </div>
+
+        <div>
+          <strong>ESP32</strong>
+          <small>Microcontroller</small>
+        </div>
+
+      </div>
+
+
+      <div class="connector-line"></div>
+
+
+      <div class="component-box lora-component">
+
+        <div class="component-icon">
+          <i class="fa-solid fa-tower-broadcast"></i>
+        </div>
+
+        <div>
+          <strong>SX1278 LoRa</strong>
+          <small>433 MHz Transceiver</small>
+        </div>
+
+      </div>
+
+
+      <div class="pin-list">
+
+        <div class="pin-title">
+          ESP32 → SX1278 CONNECTIONS
+        </div>
+
+        <div class="pin-row">
+          <span>SS / NSS</span>
+          <strong>GPIO 5</strong>
+        </div>
+
+        <div class="pin-row">
+          <span>RST</span>
+          <strong>GPIO 14</strong>
+        </div>
+
+        <div class="pin-row">
+          <span>DIO0</span>
+          <strong>GPIO 26</strong>
+        </div>
+
+        <div class="pin-row">
+          <span>SPI</span>
+          <strong>VSPI</strong>
+        </div>
+
+      </div>
+
+
+      <div class="node-extra">
+
+        <span>
+          <i class="fa-solid fa-lightbulb"></i>
+          LED
+          <b>GPIO 25</b>
+        </span>
+
+        <span>
+          <i class="fa-solid fa-volume-high"></i>
+          Buzzer
+          <b>GPIO 27</b>
+        </span>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+
+  <!-- PIN TABLE -->
+
+  <div class="pin-table-wrapper">
+
+    <div class="pin-table-heading">
+
+      <span>GPIO CONFIGURATION</span>
+
+      <h3>Hardware Pin Mapping</h3>
+
+    </div>
+
+
+    <table>
+
+      <thead>
+        <tr>
+          <th>Component</th>
+          <th>Function</th>
+          <th>ESP32 GPIO</th>
+          <th>Purpose</th>
+        </tr>
+      </thead>
+
+      <tbody>
+
+        <tr>
+          <td>SX1278</td>
+          <td>SS / NSS</td>
+          <td><code>GPIO 5</code></td>
+          <td>SPI Chip Select</td>
+        </tr>
+
+        <tr>
+          <td>SX1278</td>
+          <td>RST</td>
+          <td><code>GPIO 14</code></td>
+          <td>LoRa Reset</td>
+        </tr>
+
+        <tr>
+          <td>SX1278</td>
+          <td>DIO0</td>
+          <td><code>GPIO 26</code></td>
+          <td>Interrupt / Packet Event</td>
+        </tr>
+
+        <tr>
+          <td>LED</td>
+          <td>Alert Indicator</td>
+          <td><code>GPIO 25</code></td>
+          <td>Visual Emergency Alert</td>
+        </tr>
+
+        <tr>
+          <td>Buzzer</td>
+          <td>Alert Output</td>
+          <td><code>GPIO 27</code></td>
+          <td>Audio Emergency Alert</td>
+        </tr>
+
+        <tr>
+          <td>Switch</td>
+          <td>Emergency Trigger</td>
+          <td><code>GPIO 4</code></td>
+          <td>Manual Emergency Signal</td>
+        </tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+</section>
+
+
+
+<!-- =========================
+     DEMO
+========================= -->
+
+<section class="section demo-section" id="demo">
+
+  <div class="section-heading center">
+
+    <span>04 • WORKING DEMO</span>
+
+    <h2>
+      How the
+      <strong>emergency alert works.</strong>
+    </h2>
+
+    <p>
+      A simple demonstration of how an emergency message
+      travels from one LoRa node to another.
+    </p>
+
+  </div>
+
+
+  <div class="demo-flow">
+
+
+    <div class="demo-step">
+
+      <div class="step-number">01</div>
+
+      <div class="demo-icon red">
+        <i class="fa-solid fa-hand-pointer"></i>
+      </div>
+
+      <h3>Emergency Trigger</h3>
+
+      <p>
+        The user presses the emergency switch
+        connected to the transmitter node.
+      </p>
+
+    </div>
+
+
+    <div class="flow-arrow">
+      <i class="fa-solid fa-arrow-right"></i>
+    </div>
+
+
+    <div class="demo-step">
+
+      <div class="step-number">02</div>
+
+      <div class="demo-icon blue">
+        <i class="fa-solid fa-tower-broadcast"></i>
+      </div>
+
+      <h3>LoRa Transmission</h3>
+
+      <p>
+        ESP32 processes the event and transmits
+        the emergency packet using SX1278.
+      </p>
+
+    </div>
+
+
+    <div class="flow-arrow">
+      <i class="fa-solid fa-arrow-right"></i>
+    </div>
+
+
+    <div class="demo-step">
+
+      <div class="step-number">03</div>
+
+      <div class="demo-icon green">
+        <i class="fa-solid fa-satellite-dish"></i>
+      </div>
+
+      <h3>Message Received</h3>
+
+      <p>
+        The receiver node detects the transmitted
+        emergency packet.
+      </p>
+
+    </div>
+
+
+    <div class="flow-arrow">
+      <i class="fa-solid fa-arrow-right"></i>
+    </div>
+
+
+    <div class="demo-step">
+
+      <div class="step-number">04</div>
+
+      <div class="demo-icon yellow">
+        <i class="fa-solid fa-bell"></i>
+      </div>
+
+      <h3>Alert Activated</h3>
+
+      <p>
+        The receiver activates the LED and buzzer
+        to notify the user.
+      </p>
+
+    </div>
+
+  </div>
+
+
+  <!-- LIVE DEMO CARD -->
+
+  <div class="live-demo">
+
+    <div class="live-header">
+
+      <div>
+        <span class="live-dot"></span>
+        SYSTEM SIMULATION
+      </div>
+
+      <span class="status">READY</span>
+
+    </div>
+
+
+    <div class="simulation">
+
+      <div class="sim-node">
+
+        <div class="sim-circle">
+          <i class="fa-solid fa-microchip"></i>
+        </div>
+
+        <strong>NODE A</strong>
+
+        <small>Transmitter</small>
+
+      </div>
+
+
+      <div class="sim-connection">
+
+        <div class="packet">
+          EMERGENCY
+        </div>
+
+        <div class="wave-line"></div>
+
+        <i class="fa-solid fa-tower-broadcast"></i>
+
+      </div>
+
+
+      <div class="sim-node receiver-node">
+
+        <div class="sim-circle">
+          <i class="fa-solid fa-microchip"></i>
+        </div>
+
+        <strong>NODE B</strong>
+
+        <small>Receiver</small>
+
+      </div>
+
+    </div>
+
+
+    <div class="simulation-controls">
+
+      <button id="simulateButton">
+
+        <i class="fa-solid fa-triangle-exclamation"></i>
+
+        Simulate Emergency Alert
+
+      </button>
+
+      <div id="simulationStatus">
+        System ready for simulation
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<!-- =========================
+     GALLERY
+========================= -->
+
+<section class="section gallery-section" id="gallery">
+
+  <div class="section-heading center">
+
+    <span>05 • PROJECT GALLERY</span>
+
+    <h2>
+      Built,
+      <strong>tested and demonstrated.</strong>
+    </h2>
+
+    <p>
+      Real photographs from the development, hardware setup
+      and project demonstration.
+    </p>
+
+  </div>
+
+
+  <div class="gallery-grid">
+
+
+    <figure class="gallery-card gallery-large">
+
+      <img
+        src="assets/team-1.jpeg"
+        alt="Project team"
+      >
+
+      <div class="gallery-overlay">
+
+        <span>TEAM</span>
+
+        <h3>Project Team</h3>
+
+        <p>
+          Team members during the project demonstration.
+        </p>
+
+      </div>
+
+    </figure>
+
+
+    <figure class="gallery-card">
+
+      <img
+        src="assets/device-1.jpeg"
+        alt="LoRa ESP32 emergency communication device"
+      >
+
+      <div class="gallery-overlay">
+
+        <span>HARDWARE</span>
+
+        <h3>Emergency Communication Node</h3>
+
+        <p>
+          ESP32 based portable communication node.
+        </p>
+
+      </div>
+
+    </figure>
+
+
+    <figure class="gallery-card">
+
+      <img
+        src="assets/team-2.jpeg"
+        alt="Team project demonstration"
+      >
+
+      <div class="gallery-overlay">
+
+        <span>DEMONSTRATION</span>
+
+        <h3>Project Presentation</h3>
+
+        <p>
+          Hardware demonstration and project presentation.
+        </p>
+
+      </div>
+
+    </figure>
+
+
+    <figure class="gallery-card gallery-wide">
+
+      <img
+        src="assets/development.jpeg"
+        alt="Project development setup"
+      >
+
+      <div class="gallery-overlay">
+
+        <span>DEVELOPMENT</span>
+
+        <h3>Development & Testing</h3>
+
+        <p>
+          Hardware wiring, testing and software development.
+        </p>
+
+      </div>
+
+    </figure>
+
+  </div>
+
+</section>
+
+
+
+<!-- =========================
+     CONTACT
+========================= -->
+
+<section class="section contact-section" id="contact">
+
+  <div class="contact-box">
+
+    <div class="contact-content">
+
+      <span>06 • PROJECT</span>
+
+      <h2>
+        Technology for
+        <strong>emergency situations.</strong>
+      </h2>
+
+      <p>
+        LoRa Emergency Communication System demonstrates
+        how low-power wireless technology can provide an
+        alternative communication channel during critical
+        situations.
+      </p>
+
+      <div class="contact-buttons">
+
+        <a href="#overview" class="primary-button">
+          <i class="fa-solid fa-arrow-up"></i>
+          Back to Overview
+        </a>
+
+        <a href="#gallery" class="outline-button">
+          <i class="fa-regular fa-images"></i>
+          View Gallery
+        </a>
+
+      </div>
+
+    </div>
+
+
+    <div class="contact-visual">
+
+      <div class="big-signal">
+
+        <i class="fa-solid fa-tower-broadcast"></i>
+
+      </div>
+
+      <div class="contact-orbit orbit-a"></div>
+      <div class="contact-orbit orbit-b"></div>
+      <div class="contact-orbit orbit-c"></div>
+
+    </div>
+
+  </div>
+
+</section>
+<!-- ================= CONTACT SECTION ================= -->
+<section id="contact" class="contact-section">
+
+  <div class="contact-container">
+
+    <!-- Left Content -->
+    <div class="contact-info">
+
+      <span class="section-tag">GET IN TOUCH</span>
+
+      <h2>
+        Have a question about
+        <span>the project?</span>
+      </h2>
+
+      <p>
+        Interested in the LoRa Based ESP32 Emergency Communication System?
+        Feel free to reach out for project details, technical discussions,
+        collaboration, or demonstrations.
+      </p>
+
+      <div class="contact-cards">
+
+        <a href="mailto:yourmail@gmail.com" class="contact-card">
+          <div class="contact-icon">✉</div>
+          <div>
+            <small>Email</small>
+            <strong>pranaybommana06@gmail.com</strong>
+          </div>
+        </a>
+
+        <a href="https://github.com/Pranaybommana01"
+           target="_blank"
+           class="contact-card">
+
+          <div class="contact-icon">⌘</div>
+
+          <div>
+            <small>GitHub</small>
+            <strong>Pranaybommana01</strong>
+          </div>
+
+        </a>
+
+      </div>
+
+    </div>
+
+
+    <!-- Right Contact Form -->
+    <div class="contact-form-wrapper">
+
+      <form id="contactForm" class="contact-form">
+
+        <div class="form-header">
+          <span>PROJECT INQUIRY</span>
+          <h3>Send us a message</h3>
+        </div>
+
+        <div class="input-row">
+
+          <div class="input-group">
+            <label>Your Name</label>
+            <input
+              type="text"
+              id="name"
+              placeholder="Enter your name"
+              required
+            />
+          </div>
+
+          <div class="input-group">
+            <label>Email Address</label>
+            <input
+              type="email"
+              id="email"
+              placeholder="you@example.com"
+              required
+            />
+          </div>
+
+        </div>
+
+
+        <div class="input-group">
+
+          <label>Subject</label>
+
+          <input
+            type="text"
+            id="subject"
+            placeholder="Project inquiry"
+            required
+          />
+
+        </div>
+
+
+        <div class="input-group">
+
+          <label>Message</label>
+
+          <textarea
+            id="message"
+            rows="6"
+            placeholder="Tell us what you'd like to know..."
+            required
+          ></textarea>
+
+        </div>
+
+
+        <button type="submit" class="send-btn">
+
+          <span>Send Message</span>
+
+          <span class="send-arrow">→</span>
+
+        </button>
+
+        <p id="formStatus" class="form-status"></p>
+
+      </form>
+
+    </div>
+
+  </div>
+
+
+  <!-- Bottom Project Info -->
+
+  <div class="contact-bottom">
+
+    <div>
+      <span class="status-dot"></span>
+      Project Available for Discussion
+    </div>
+
+    <div>
+      ESP32 • LoRa SX1278 • Emergency Communication
+    </div>
+
+  </div>
+
+</section>
+
+</main>
+
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+  <div class="footer-brand">
+
+    <div class="footer-icon">
+      <i class="fa-solid fa-tower-broadcast"></i>
+    </div>
+
+    <div>
+      <strong>LoRa Emergency System</strong>
+      <span>ESP32 • SX1278 • IoT</span>
+    </div>
+
+  </div>
+
+
+  <p>
+    © 2026 LoRa Based Emergency Communication System.
+    Built for reliable communication.
+  </p>
+
+</footer>
+
+
+
+<!-- =========================
+     SCRIPT
+========================= -->
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
